@@ -1,3 +1,0 @@
-packet: Scripted.ScriptedPeripheral @ sysbus 0x60000000
-    size: 0x14
-    file: "link.py"
