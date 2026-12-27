@@ -1,0 +1,332 @@
+[controller] [2.034148s] (ble0) BLE Tx ch=37 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [2.034732s] (ble0) BLE Tx ch=38 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [2.035316s] (ble0) BLE Tx ch=39 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [3.039061s] (ble0) BLE Tx ch=37 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [3.039645s] (ble0) BLE Tx ch=38 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [3.040229s] (ble0) BLE Tx ch=39 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [4.048461s] (ble0) BLE Tx ch=37 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[controller] [4.049034s] (ble0) BLE Tx ch=38 phy=1M from=controller.radio len=33 data=D6 BE 89 8E 60 1B AE C8 8E EC B6 D4 02 01 06 11 07 31 6E 6F 6D 6D 6F 63 30 70 6F 6F 6C 01 00 50 4C
+[central] [4.049480s] (ble0) BLE Tx ch=38 phy=1M from=central.radio len=40 data=D6 BE 89 8E E5 22 FA 02 EB 53 83 FF AE C8 8E EC B6 D4 9C 02 77 D7 91 9F 09 01 00 00 28 00 00 00 90 01 FF FF FF FF 1F A5
+[central] [4.051060s] (ble0) BLE Tx ch=0 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.051290s] (ble0) BLE Tx ch=0 phy=1M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.101060s] (ble0) BLE Tx ch=15 phy=1M from=central.radio len=15 data=9C 02 77 D7 1F 09 08 FF 41 01 00 00 00 00 00
+[controller] [4.101362s] (ble0) BLE Tx ch=15 phy=1M from=controller.radio len=15 data=9C 02 77 D7 0B 09 0E FF 49 01 00 00 00 00 00
+[central] [4.101664s] (ble0) BLE Tx ch=15 phy=1M from=central.radio len=17 data=9C 02 77 D7 02 0B 07 00 06 00 01 03 00 09 10 01 03
+[controller] [4.101982s] (ble0) BLE Tx ch=15 phy=1M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.151060s] (ble0) BLE Tx ch=0 phy=1M from=central.radio len=15 data=9C 02 77 D7 0F 09 09 2F 41 01 00 00 00 00 00
+[controller] [4.151362s] (ble0) BLE Tx ch=0 phy=1M from=controller.radio len=15 data=9C 02 77 D7 1B 09 09 2F 49 01 00 00 00 00 00
+[central] [4.151664s] (ble0) BLE Tx ch=0 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.151894s] (ble0) BLE Tx ch=0 phy=1M from=controller.radio len=17 data=9C 02 77 D7 06 0B 07 00 06 00 02 03 00 09 10 00 00
+[central] [4.201060s] (ble0) BLE Tx ch=35 phy=1M from=central.radio len=9 data=9C 02 77 D7 0F 03 16 02 02
+[controller] [4.201314s] (ble0) BLE Tx ch=35 phy=1M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.251060s] (ble0) BLE Tx ch=10 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.251290s] (ble0) BLE Tx ch=10 phy=1M from=controller.radio len=9 data=9C 02 77 D7 07 03 17 07 07
+[central] [4.301060s] (ble0) BLE Tx ch=21 phy=1M from=central.radio len=11 data=9C 02 77 D7 0F 05 18 02 02 0A 00
+[controller] [4.301330s] (ble0) BLE Tx ch=21 phy=1M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.351060s] (ble0) BLE Tx ch=5 phy=1M from=central.radio len=33 data=9C 02 77 D7 12 1B 41 00 06 00 0C 6F A3 DA 8F B4 6A 4A CF 6E CA A9 D6 37 D3 93 8B D6 B9 9A B2 A5 7D
+[controller] [4.351506s] (ble0) BLE Tx ch=5 phy=1M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.351736s] (ble0) BLE Tx ch=5 phy=1M from=central.radio len=33 data=9C 02 77 D7 1D 1B CC D5 51 A4 59 8E 6D 4B BA 13 53 7C 6F E1 33 68 C8 75 10 7E 31 FF 8C 13 EF 83 7A
+[controller] [4.352182s] (ble0) BLE Tx ch=5 phy=1M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.352412s] (ble0) BLE Tx ch=5 phy=1M from=central.radio len=21 data=9C 02 77 D7 01 0F D8 E2 38 6C 59 6A DF 3B 90 19 F9 77 25 66 7E
+[controller] [4.352762s] (ble0) BLE Tx ch=5 phy=1M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.401060s] (ble0) BLE Tx ch=13 phy=1M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.401290s] (ble0) BLE Tx ch=13 phy=1M from=controller.radio len=33 data=9C 02 77 D7 1A 1B 41 00 06 00 0C EC 2B 62 6D 56 19 CD 51 FB 13 98 6E 1A EB D2 72 7A 4F B8 0B 46 52
+[central] [4.401736s] (ble0) BLE Tx ch=13 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.401966s] (ble0) BLE Tx ch=13 phy=1M from=controller.radio len=33 data=9C 02 77 D7 15 1B EA 61 FE D5 D2 DB D7 12 C4 EC B5 41 92 9B E6 00 10 53 F2 B4 5C 32 72 1C 64 B3 99
+[central] [4.402412s] (ble0) BLE Tx ch=13 phy=1M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.402642s] (ble0) BLE Tx ch=13 phy=1M from=controller.radio len=21 data=9C 02 77 D7 19 0F 51 05 97 BA 84 FF 4F B5 1D 39 2A CD 33 18 6C
+[central] [4.402992s] (ble0) BLE Tx ch=13 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.403221s] (ble0) BLE Tx ch=13 phy=1M from=controller.radio len=27 data=9C 02 77 D7 06 15 11 00 06 00 03 21 E5 09 09 97 74 62 88 FC 5D 65 8E A2 26 6F D2
+[central] [4.451060s] (ble0) BLE Tx ch=15 phy=1M from=central.radio len=27 data=9C 02 77 D7 0E 15 11 00 06 00 04 DF 59 0F 74 43 97 D1 2C C9 03 DD 32 F6 F4 E8 02
+[controller] [4.451458s] (ble0) BLE Tx ch=15 phy=1M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.501060s] (ble0) BLE Tx ch=3 phy=1M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.501290s] (ble0) BLE Tx ch=3 phy=1M from=controller.radio len=27 data=9C 02 77 D7 06 15 11 00 06 00 04 88 90 BD 3B B6 AD 18 C6 94 11 0F 4D 4D 8F C5 6C
+[central] [4.551060s] (ble0) BLE Tx ch=29 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.551255s] (ble0) BLE Tx ch=29 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.601060s] (ble0) BLE Tx ch=18 phy=2M from=central.radio len=15 data=9C 02 77 D7 03 09 14 1B 00 48 01 45 00 98 02
+[controller] [4.601291s] (ble0) BLE Tx ch=18 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.651060s] (ble0) BLE Tx ch=13 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.651255s] (ble0) BLE Tx ch=13 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0B 09 15 FB 00 48 08 FB 00 48 08
+[central] [4.701060s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=27 data=9C 02 77 D7 02 15 11 00 06 00 0D 2E A8 64 4A 35 FB 28 34 B2 6A CC 6C 88 DE F8 A2
+[controller] [4.701339s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.751060s] (ble0) BLE Tx ch=2 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.751255s] (ble0) BLE Tx ch=2 phy=2M from=controller.radio len=27 data=9C 02 77 D7 0A 15 11 00 06 00 0D 85 A0 B8 4C 9F CC 80 7C 4C E3 69 C8 E3 37 79 37
+[central] [4.801060s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=29 data=9C 02 77 D7 03 17 03 00 00 00 00 00 00 00 00 00 00 F3 B8 A1 08 EE 48 82 27 49 00 CA 9F
+[controller] [4.801347s] (ble0) BLE Tx ch=12 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [4.851060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [4.851255s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=19 data=9C 02 77 D7 1B 0D 04 98 22 64 D8 EE 32 78 F2 A5 67 A2 92
+[central] [4.851501s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.851696s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=7 data=9C 02 77 D7 07 01 05
+[central] [4.901060s] (ble0) BLE Tx ch=0 phy=2M from=central.radio len=11 data=9C 02 77 D7 0F 05 6A E5 92 39 E8
+[controller] [4.901275s] (ble0) BLE Tx ch=0 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [4.951060s] (ble0) BLE Tx ch=23 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [4.951255s] (ble0) BLE Tx ch=23 phy=2M from=controller.radio len=11 data=9C 02 77 D7 07 05 C1 9C F8 E9 3B
+[central] [5.001060s] (ble0) BLE Tx ch=23 phy=2M from=central.radio len=17 data=9C 02 77 D7 0E 0B 2A EA D5 A0 AA AE 71 2D 99 6D 19
+[controller] [5.001299s] (ble0) BLE Tx ch=23 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.051060s] (ble0) BLE Tx ch=9 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.051255s] (ble0) BLE Tx ch=9 phy=2M from=controller.radio len=17 data=9C 02 77 D7 06 0B 78 8B 8E 99 25 6E 4F 7A 78 D5 9F
+[central] [5.101060s] (ble0) BLE Tx ch=6 phy=2M from=central.radio len=37 data=9C 02 77 D7 0E 1F 51 DA 9E E5 50 9A E8 8A A5 5E 02 50 48 21 B0 F7 A1 4B A5 09 27 41 11 F5 58 29 FD 97 84 1D 5B
+[controller] [5.101379s] (ble0) BLE Tx ch=6 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.151060s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.151255s] (ble0) BLE Tx ch=14 phy=2M from=controller.radio len=19 data=9C 02 77 D7 06 0D 6D 13 97 7C E5 6B 2D 01 C0 75 D9 39 5E
+[central] [5.201060s] (ble0) BLE Tx ch=17 phy=2M from=central.radio len=21 data=9C 02 77 D7 0E 0F 40 69 2A 95 38 ED 86 B1 B4 70 5C 4E 1F 23 62
+[controller] [5.201315s] (ble0) BLE Tx ch=17 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.251060s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.251255s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=37 data=9C 02 77 D7 16 1F D3 19 F7 7D DC B9 4F 1E 53 4F 62 76 C3 9D 27 A9 E5 3A 66 40 9A 6D 90 CA 13 A7 23 78 76 63 D9
+[central] [5.251573s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.251768s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=31 data=9C 02 77 D7 09 19 AE 37 23 00 53 65 78 B0 86 CF 84 F6 C8 96 4B 03 9B 57 24 25 F5 B5 93 EF 81
+[central] [5.301060s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=21 data=9C 02 77 D7 02 0F 32 6B BB D7 BE D0 E2 88 48 18 57 26 DA BD 7D
+[controller] [5.301315s] (ble0) BLE Tx ch=14 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.351060s] (ble0) BLE Tx ch=27 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.351255s] (ble0) BLE Tx ch=27 phy=2M from=controller.radio len=37 data=9C 02 77 D7 0A 1F A3 6A 5F 48 06 68 F4 77 12 BA 16 63 EB A9 53 19 49 C4 43 FF 92 F1 D3 B4 21 BB C6 F3 47 ED B7
+[central] [5.401060s] (ble0) BLE Tx ch=27 phy=2M from=central.radio len=19 data=9C 02 77 D7 02 0D A9 82 9C 35 64 E7 07 81 CA 11 46 DF 58
+[controller] [5.401307s] (ble0) BLE Tx ch=27 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.451060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.451255s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=20 data=9C 02 77 D7 0A 0E FF 66 7A 00 32 BF 83 D3 42 96 40 13 B2 0C
+[central] [5.501060s] (ble0) BLE Tx ch=26 phy=2M from=central.radio len=19 data=9C 02 77 D7 02 0D EA 60 F7 E2 65 A9 18 19 63 FA BD C4 7F
+[controller] [5.501307s] (ble0) BLE Tx ch=26 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.551060s] (ble0) BLE Tx ch=27 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.551255s] (ble0) BLE Tx ch=27 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 86 2A 8D D7 1C 6E 89 DB 6E
+[central] [5.601060s] (ble0) BLE Tx ch=6 phy=2M from=central.radio len=22 data=9C 02 77 D7 02 10 DD 68 CE 33 DE AF E6 E9 9F C4 3F BE 2B 6A 70 66
+[controller] [5.601319s] (ble0) BLE Tx ch=6 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.651060s] (ble0) BLE Tx ch=7 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.651255s] (ble0) BLE Tx ch=7 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.701060s] (ble0) BLE Tx ch=0 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.701255s] (ble0) BLE Tx ch=0 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.751060s] (ble0) BLE Tx ch=25 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.751255s] (ble0) BLE Tx ch=25 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.801060s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.801255s] (ble0) BLE Tx ch=28 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [5.851060s] (ble0) BLE Tx ch=36 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.851255s] (ble0) BLE Tx ch=36 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [5.901060s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [5.901255s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=23 data=9C 02 77 D7 16 11 05 33 BD 2C 17 E8 52 26 0D E1 0C 3E 01 A1 BE FD 4D
+[central] [5.901517s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [5.901712s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 BE B6 2A 34 A7 34 56 71 31
+[central] [5.951060s] (ble0) BLE Tx ch=5 phy=2M from=central.radio len=22 data=9C 02 77 D7 02 10 01 96 F8 4E 83 5E F1 C1 C4 CA 86 6D 5C 2B 53 F7
+[controller] [5.951319s] (ble0) BLE Tx ch=5 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.001060s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.001255s] (ble0) BLE Tx ch=21 phy=2M from=controller.radio len=37 data=9C 02 77 D7 1A 1F EE E0 39 0D AF 4D 00 D9 27 8C 73 13 03 85 AA D7 A0 94 94 34 3C E4 BD E8 D9 5E 5C B2 49 C2 AA
+[central] [6.001573s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.001768s] (ble0) BLE Tx ch=21 phy=2M from=controller.radio len=13 data=9C 02 77 D7 15 07 2B BA E3 E0 B1 51 2A
+[central] [6.001990s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.002185s] (ble0) BLE Tx ch=21 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 3D EF 33 27 25 B0 0C 5E 34
+[central] [6.051060s] (ble0) BLE Tx ch=10 phy=2M from=central.radio len=22 data=9C 02 77 D7 02 10 6F ED 3C 04 23 FC BE D8 05 75 6A B8 E8 05 2D 54
+[controller] [6.051319s] (ble0) BLE Tx ch=10 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.101060s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.101255s] (ble0) BLE Tx ch=24 phy=2M from=controller.radio len=23 data=9C 02 77 D7 1A 11 68 50 FA 50 52 C3 8A D2 AD CD B2 2D 9A FC 73 AB 29
+[central] [6.101517s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.101712s] (ble0) BLE Tx ch=24 phy=2M from=controller.radio len=15 data=9C 02 77 D7 06 09 C5 AA 7F E6 E8 B4 86 D7 97
+[central] [6.151060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=22 data=9C 02 77 D7 0E 10 D7 4A 4E 4D 60 D7 74 DF 5B BB 5C A8 C6 3C 8E 41
+[controller] [6.151319s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [6.201060s] (ble0) BLE Tx ch=18 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.201255s] (ble0) BLE Tx ch=18 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.251060s] (ble0) BLE Tx ch=0 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.251255s] (ble0) BLE Tx ch=0 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [6.301060s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.301255s] (ble0) BLE Tx ch=4 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.351060s] (ble0) BLE Tx ch=23 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.351255s] (ble0) BLE Tx ch=23 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [6.401060s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.401255s] (ble0) BLE Tx ch=31 phy=2M from=controller.radio len=31 data=9C 02 77 D7 16 19 91 C3 DD E5 FC CB E5 59 57 AD 9B 50 08 16 FF D4 13 2C CF 64 8B 7B 09 DC 4D
+[central] [6.401549s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.401744s] (ble0) BLE Tx ch=31 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 10 87 2E DF 56 51 DA 5C 8F
+[central] [6.451060s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=23 data=9C 02 77 D7 02 11 CF 81 D0 CC B6 2E 9A D3 01 C0 72 EC 2C 6B CC C3 A3
+[controller] [6.451323s] (ble0) BLE Tx ch=30 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.501060s] (ble0) BLE Tx ch=19 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.501255s] (ble0) BLE Tx ch=19 phy=2M from=controller.radio len=23 data=9C 02 77 D7 1A 11 78 D3 CE F1 EB 1E FB C1 31 38 16 82 6C FA 49 6E 94
+[central] [6.501517s] (ble0) BLE Tx ch=19 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.501712s] (ble0) BLE Tx ch=19 phy=2M from=controller.radio len=15 data=9C 02 77 D7 06 09 D7 9F F9 D8 12 3D EA C4 1B
+[central] [6.551060s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=22 data=9C 02 77 D7 0E 10 B8 20 8F 06 33 BD 57 4B 2C CE 94 80 43 3D 5B 33
+[controller] [6.551319s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [6.601060s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.601255s] (ble0) BLE Tx ch=31 phy=2M from=controller.radio len=23 data=9C 02 77 D7 16 11 10 31 73 00 B6 FF 1E 57 CB A6 BE 36 03 F7 A2 36 45
+[central] [6.601517s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.601712s] (ble0) BLE Tx ch=31 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 3D CF 55 66 0B 67 D3 7E C9
+[central] [6.651060s] (ble0) BLE Tx ch=16 phy=2M from=central.radio len=23 data=9C 02 77 D7 02 11 0B 89 21 7E 71 4A 21 7F F8 1B 02 6C FD 94 3F 53 EC
+[controller] [6.651323s] (ble0) BLE Tx ch=16 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.701060s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.701255s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=23 data=9C 02 77 D7 1A 11 20 EC 18 90 5B D8 9C 2F FA 49 E3 7F C8 A8 3E 88 DF
+[central] [6.701517s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.701712s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=15 data=9C 02 77 D7 06 09 EE 3C 49 9D D8 3B 40 C5 27
+[central] [6.751060s] (ble0) BLE Tx ch=11 phy=2M from=central.radio len=28 data=9C 02 77 D7 0E 16 82 F6 38 BF 53 60 4E B9 0A 40 DA A3 ED 3A E3 AF B2 37 D0 86 7A D2
+[controller] [6.751343s] (ble0) BLE Tx ch=11 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [6.801060s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.801255s] (ble0) BLE Tx ch=12 phy=2M from=controller.radio len=23 data=9C 02 77 D7 16 11 ED A5 9A 44 04 EB 20 A3 CE 99 B3 24 CB 74 0D 02 C3
+[central] [6.801517s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.801712s] (ble0) BLE Tx ch=12 phy=2M from=controller.radio len=15 data=9C 02 77 D7 0A 09 85 C7 98 BF FC FF DB 6A 58
+[central] [6.851060s] (ble0) BLE Tx ch=10 phy=2M from=central.radio len=23 data=9C 02 77 D7 02 11 78 3C C5 67 C3 A6 8D 79 06 75 43 42 40 5E 11 D0 74
+[controller] [6.851323s] (ble0) BLE Tx ch=10 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [6.901060s] (ble0) BLE Tx ch=11 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.901255s] (ble0) BLE Tx ch=11 phy=2M from=controller.radio len=23 data=9C 02 77 D7 1A 11 EF 45 58 9C B4 3E 19 B2 7A D3 21 C4 1F 61 63 2A 94
+[central] [6.901517s] (ble0) BLE Tx ch=11 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [6.901712s] (ble0) BLE Tx ch=11 phy=2M from=controller.radio len=15 data=9C 02 77 D7 06 09 A3 7E E5 18 10 12 9F 7E 12
+[central] [6.951060s] (ble0) BLE Tx ch=19 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [6.951255s] (ble0) BLE Tx ch=19 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.001060s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.001255s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=37 data=9C 02 77 D7 16 1F BA FD 2C 47 0B DD 07 79 1F 98 98 2A C8 35 68 57 05 82 63 E2 3A 33 CF C1 D9 3A F1 1C 15 3B F1
+[central] [7.001573s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.001768s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=12 data=9C 02 77 D7 09 06 A6 B6 B2 42 6D E9
+[central] [7.051060s] (ble0) BLE Tx ch=19 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.051255s] (ble0) BLE Tx ch=19 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.101060s] (ble0) BLE Tx ch=2 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.101255s] (ble0) BLE Tx ch=2 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.151060s] (ble0) BLE Tx ch=22 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.151255s] (ble0) BLE Tx ch=22 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.201060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.201255s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.251060s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.251255s] (ble0) BLE Tx ch=21 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.301060s] (ble0) BLE Tx ch=2 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.301255s] (ble0) BLE Tx ch=2 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.351060s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.351255s] (ble0) BLE Tx ch=12 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.401060s] (ble0) BLE Tx ch=13 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.401255s] (ble0) BLE Tx ch=13 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.451060s] (ble0) BLE Tx ch=16 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.451255s] (ble0) BLE Tx ch=16 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.501060s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.501255s] (ble0) BLE Tx ch=24 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.551060s] (ble0) BLE Tx ch=6 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.551255s] (ble0) BLE Tx ch=6 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.601060s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.601255s] (ble0) BLE Tx ch=4 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.651060s] (ble0) BLE Tx ch=9 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.651255s] (ble0) BLE Tx ch=9 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.701060s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.701255s] (ble0) BLE Tx ch=30 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.751060s] (ble0) BLE Tx ch=13 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.751255s] (ble0) BLE Tx ch=13 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.801060s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.801255s] (ble0) BLE Tx ch=28 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.851060s] (ble0) BLE Tx ch=0 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.851255s] (ble0) BLE Tx ch=0 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [7.901060s] (ble0) BLE Tx ch=22 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [7.901255s] (ble0) BLE Tx ch=22 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [7.951060s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [7.951255s] (ble0) BLE Tx ch=14 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.001060s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.001255s] (ble0) BLE Tx ch=14 phy=2M from=controller.radio len=37 data=9C 02 77 D7 1A 1F 44 C4 33 33 DF F8 CD 3F 86 0B EE 34 1A F8 7D 98 C8 EC BA 5B 3E A6 51 8F C6 90 96 B9 07 CA 2A
+[central] [8.001573s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.001768s] (ble0) BLE Tx ch=14 phy=2M from=controller.radio len=12 data=9C 02 77 D7 05 06 11 16 68 D8 B0 D1
+[central] [8.051060s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.051255s] (ble0) BLE Tx ch=24 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.101060s] (ble0) BLE Tx ch=3 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.101255s] (ble0) BLE Tx ch=3 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.151060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.151255s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.201060s] (ble0) BLE Tx ch=23 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.201255s] (ble0) BLE Tx ch=23 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.251060s] (ble0) BLE Tx ch=5 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.251255s] (ble0) BLE Tx ch=5 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.301060s] (ble0) BLE Tx ch=7 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.301255s] (ble0) BLE Tx ch=7 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.351060s] (ble0) BLE Tx ch=1 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.351255s] (ble0) BLE Tx ch=1 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.401060s] (ble0) BLE Tx ch=20 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.401255s] (ble0) BLE Tx ch=20 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.451060s] (ble0) BLE Tx ch=26 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.451255s] (ble0) BLE Tx ch=26 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.501060s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.501255s] (ble0) BLE Tx ch=24 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.551060s] (ble0) BLE Tx ch=0 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.551255s] (ble0) BLE Tx ch=0 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.601060s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.601255s] (ble0) BLE Tx ch=34 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.651060s] (ble0) BLE Tx ch=5 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.651255s] (ble0) BLE Tx ch=5 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.701060s] (ble0) BLE Tx ch=3 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.701255s] (ble0) BLE Tx ch=3 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.751060s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.751255s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.801060s] (ble0) BLE Tx ch=13 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.801255s] (ble0) BLE Tx ch=13 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.851060s] (ble0) BLE Tx ch=7 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.851255s] (ble0) BLE Tx ch=7 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [8.901060s] (ble0) BLE Tx ch=27 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [8.901255s] (ble0) BLE Tx ch=27 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [8.951060s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [8.951255s] (ble0) BLE Tx ch=31 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [9.001060s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [9.001255s] (ble0) BLE Tx ch=30 phy=2M from=controller.radio len=37 data=9C 02 77 D7 16 1F 1E C7 68 02 F0 51 B9 D8 D5 1A 1E 73 AB 8B F5 2F B4 E0 FA 49 09 B7 65 F9 E4 14 BD EB D3 F2 11
+[central] [9.001573s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.001768s] (ble0) BLE Tx ch=30 phy=2M from=controller.radio len=12 data=9C 02 77 D7 09 06 CC CE BF 0F 8C 32
+[central] [9.051060s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [9.051255s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [9.101060s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.101255s] (ble0) BLE Tx ch=21 phy=2M from=controller.radio len=34 data=9C 02 77 D7 0B 1C 83 2B A8 42 0F 21 E4 5E 05 52 03 59 E4 4F F8 3C 26 32 03 A4 80 5B CC 5D F6 1A 7F D2
+[central] [9.151060s] (ble0) BLE Tx ch=32 phy=2M from=central.radio len=22 data=9C 02 77 D7 03 10 98 95 AD 92 09 AE 87 2A C3 C1 A4 8C 1B 0E BD D3
+[controller] [9.151319s] (ble0) BLE Tx ch=32 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [9.201060s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.201255s] (ble0) BLE Tx ch=8 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [9.251060s] (ble0) BLE Tx ch=25 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [9.251255s] (ble0) BLE Tx ch=25 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [9.301060s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.301255s] (ble0) BLE Tx ch=12 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [9.351060s] (ble0) BLE Tx ch=33 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [9.351255s] (ble0) BLE Tx ch=33 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [9.401060s] (ble0) BLE Tx ch=18 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.401255s] (ble0) BLE Tx ch=18 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [9.451084s] (ble0) BLE Tx ch=22 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [9.451279s] (ble0) BLE Tx ch=22 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [9.501085s] (ble0) BLE Tx ch=29 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.551085s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.601085s] (ble0) BLE Tx ch=18 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.651085s] (ble0) BLE Tx ch=5 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.701084s] (ble0) BLE Tx ch=26 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.751085s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.801085s] (ble0) BLE Tx ch=25 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.851085s] (ble0) BLE Tx ch=17 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.901085s] (ble0) BLE Tx ch=7 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [9.951084s] (ble0) BLE Tx ch=2 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [9.951279s] (ble0) BLE Tx ch=2 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [10.001085s] (ble0) BLE Tx ch=17 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [10.001279s] (ble0) BLE Tx ch=17 phy=2M from=controller.radio len=37 data=9C 02 77 D7 16 1F 8F 00 FD 9A BC 37 66 3A A1 48 02 E7 CB 39 2F 2C 9C 25 6C EE 38 25 6E EE 7B D9 E9 3C 6D 3F 57
+[central] [10.001598s] (ble0) BLE Tx ch=17 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [10.001792s] (ble0) BLE Tx ch=17 phy=2M from=controller.radio len=12 data=9C 02 77 D7 09 06 AD FD 27 20 85 23
+[central] [10.051085s] (ble0) BLE Tx ch=35 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [10.051279s] (ble0) BLE Tx ch=35 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [10.101085s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.151085s] (ble0) BLE Tx ch=27 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.201084s] (ble0) BLE Tx ch=5 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.251085s] (ble0) BLE Tx ch=17 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.301085s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.351085s] (ble0) BLE Tx ch=33 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.401085s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.451084s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.501085s] (ble0) BLE Tx ch=34 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [10.551085s] (ble0) BLE Tx ch=20 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [10.551279s] (ble0) BLE Tx ch=20 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [10.601085s] (ble0) BLE Tx ch=8 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.651085s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.701084s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.751085s] (ble0) BLE Tx ch=21 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.801085s] (ble0) BLE Tx ch=3 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.851085s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.901085s] (ble0) BLE Tx ch=20 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [10.951084s] (ble0) BLE Tx ch=25 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.001085s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [11.001279s] (ble0) BLE Tx ch=4 phy=2M from=controller.radio len=37 data=9C 02 77 D7 16 1F 46 9C DF BC BE 3B F5 36 B7 CD 68 FF C5 67 81 81 A1 3D F9 ED 44 4F AB 41 BF 4B 75 56 44 DF 03
+[central] [11.001598s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [11.001792s] (ble0) BLE Tx ch=4 phy=2M from=controller.radio len=12 data=9C 02 77 D7 09 06 41 0E 9D 19 5D E9
+[central] [11.051085s] (ble0) BLE Tx ch=3 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[controller] [11.051279s] (ble0) BLE Tx ch=3 phy=2M from=controller.radio len=6 data=9C 02 77 D7 05 00
+[central] [11.101085s] (ble0) BLE Tx ch=30 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.151085s] (ble0) BLE Tx ch=31 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.201084s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.251085s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.301085s] (ble0) BLE Tx ch=29 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.351085s] (ble0) BLE Tx ch=12 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.401085s] (ble0) BLE Tx ch=7 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.451084s] (ble0) BLE Tx ch=11 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.501085s] (ble0) BLE Tx ch=6 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[central] [11.551085s] (ble0) BLE Tx ch=19 phy=2M from=central.radio len=6 data=9C 02 77 D7 0D 00
+[controller] [11.551279s] (ble0) BLE Tx ch=19 phy=2M from=controller.radio len=6 data=9C 02 77 D7 09 00
+[central] [11.601085s] (ble0) BLE Tx ch=20 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.651085s] (ble0) BLE Tx ch=24 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.701084s] (ble0) BLE Tx ch=22 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.751085s] (ble0) BLE Tx ch=11 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.801085s] (ble0) BLE Tx ch=4 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.851085s] (ble0) BLE Tx ch=14 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.901085s] (ble0) BLE Tx ch=9 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00
+[central] [11.951084s] (ble0) BLE Tx ch=28 phy=2M from=central.radio len=6 data=9C 02 77 D7 01 00

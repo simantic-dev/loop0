@@ -1,0 +1,15 @@
+machines:
+  band:
+    mcu: Apollo4-Plus
+    elf: ../firmware/ready-to-flash/band.hex
+    overlay: band.board
+  controller:
+    mcu: NRF52840QIAA
+    elf: build/controller/zephyr/zephyr.elf
+    overlay: controller.board
+  central:
+    mcu: NRF52840QIAA
+    elf: build/central/zephyr/zephyr.elf
+media:
+  - type: ble
+    connect: [controller.radio, central.radio]

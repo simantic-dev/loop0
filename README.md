@@ -1,3 +1,16 @@
+<!-- simantic-banner -->
+## LOOPØ over encrypted Bluetooth LE
+
+[Simantic](https://simantic.com) ran the [published band firmware](firmware/ready-to-flash/band.hex) unchanged on a simulated Apollo4 Plus. In 12 virtual seconds, a Zephyr client paired with the band, sent a bad checksum, set the clock and received **five encrypted notifications**.
+
+[![LOOPØ simulation replay showing Bluetooth channels, rejection of a bad checksum and five encrypted notifications](sim/screenshots/loop0-ble.gif)](sim/README.md)
+
+[**Run the three-machine scenario**](sim/README.md) · [Scenario YAML](sim/loop0.yaml) · [UART output](sim/captures/uart.txt) · [BLE packets](sim/captures/ble.txt)
+
+A simulated nRF52840 running Zephyr replaces the Ambiq Cooper controller. The band reports charging and a sensor fault. The notifications demonstrate the protocol and clock update. They contain no validated health readings.
+
+---
+
 <p align="center">
   <img src="docs/images/renders/case-hero.jpg" alt="LOOPØ, a dark knit band with four small lights at its end and a steel pad in its side" width="100%">
   <br><sub>Render</sub>

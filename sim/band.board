@@ -1,0 +1,26 @@
+mux: SPI.SPIMultiplexer @ iom0
+    ActiveLowMask: 0x1
+
+nor: SPI.ScriptedSpiSlave @ mux 0
+    file: "peers/mspi_nor.py"
+    config: "{\"model\":\"W25Q64JW-IQ\"}"
+
+nand: SPI.ScriptedSpiSlave @ iom2
+    file: "peers/mt29f1g01.py"
+    config: "{\"model\":\"MT29F4G01ABBFD\"}"
+
+gpio:
+    76 -> nand@0
+    74 -> mux@0
+
+gauge: I2C.ScriptedI2cSlave @ iom5 0x36
+    file: "peers/max17048.py"
+
+link: SPI.ScriptedSpiSlave @ iom4
+    file: "link.py"
+    numberOfGpios: 1
+    0 -> gpio@53
+
+gpio:
+    54 -> link@0
+    55 -> link@1

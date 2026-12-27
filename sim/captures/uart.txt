@@ -1,0 +1,33 @@
+[controller] [0.253480s] (uart0) *** Booting Zephyr OS build v4.5.1 ***
+[central] [0.258443s] (uart0) *** Booting Zephyr OS build
+[central] [0.650181s] (uart0)  v4.5.1 ***
+[central] [0.651363s] (uart0) [00:00:00.253,479] .[0m<inf> bt_hci_core: HW Platform: Nordic Semiconductor (0x0002).[0m
+[central] [0.659538s] (uart0) [00:00:00.253,509] .[0m<inf> bt_hci_core: HW Variant: nRF52x (0x0002).[0m
+[central] [0.666352s] (uart0) [00:00:00.253,540] .[0m<inf> bt_hci_core: Controller: Zephyr Bluetooth Controller (0x00) manufacturer 0x05f1 Version 4.5 Build 1.[0m
+[central] [0.678524s] (uart0) [00:00:00.254,180] .[0m<inf> bt_hci_core: HCI transport: Controller.[0m
+[central] [0.685176s] (uart0) [00:00:00.254,333] .[0m<inf> bt_hci_core: Identity: R:FF:83:53:EB:02:FA.[0m
+[central] [0.692168s] (uart0) [00:00:00.254,364] .[0m<inf> bt_hci_core: HCI: version 5.4 (0x0d) revision 0x0000, manufacturer 0x05f1.[0m
+[central] [0.701983s] (uart0) [00:00:00.254,364] .[0m<inf> bt_hci_core: LMP: version 5.4 (0x0d) subver 0xffff.[0m
+[controller] [1.995102s] (uart0) Zephyr raw controller started 1
+[controller] [2.008078s] (uart0) HCI reset, NVDS interval 500 us
+[controller] [2.011925s] (uart0) HCI reset, NVDS interval 500 us
+[central] [4.040290s] (uart0) Found Loop0 service
+[central] [5.951758s] (uart0) Encrypted link level 2
+[central] [5.953945s] (uart0) ATT MTU 65
+[central] [5.955036s] (uart0) Band rejected bad CRC
+[central] [7.002295s] (uart0) GET_INFO v7 firmware 0.12 flags 0x11 battery 60 uptime 4 log 0
+[central] [7.008123s] (uart0) RAW_INFO unavailable (NO_SENSOR)
+[central] [7.011223s] (uart0) LOG_INFO first 0 next 0
+[central] [7.013499s] (uart0) ECG refused while charging
+[central] [7.016050s] (uart0) SpO2 refused while charging
+[central] [7.018692s] (uart0) Invalid stream mask rejected
+[central] [7.021424s] (uart0) SET_TIME accepted
+[central] [7.023154s] (uart0) Streaming enabled
+[central] [7.024884s] (uart0) Vitals notification battery 60 flags 0x11
+[central] [9.002274s] (uart0) Vitals notification battery 60 flags 0x11
+[central] [9.006192s] (uart0) PASS encrypted Loop0 exchange
+[central] [9.009018s] (uart0) Vitals notification battery 60 flags 0x11
+[central] [11.002299s] (uart0) Vitals notification battery 60 flags 0x11
+[central] [11.006216s] (uart0) Vitals notification battery 60 flags 0x11
+BLE trace SHA-256 9f69d92f46489b64db4509f6d8a54cf842441014dcc253f51c0f2cfcc441ca9c
+PASS encrypted Loop0 stream via Zephyr controller. Sensor fault and raw log unavailable.
