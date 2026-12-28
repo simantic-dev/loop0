@@ -30,6 +30,16 @@ For research, not a medical device. Read the [open items](docs/open-items.md) be
 
 ---
 
+## Firmware simulation
+
+This fork runs [Het Bhavsar’s original LOOPØ release](https://github.com/Het-Bhavsar/loop0/tree/6735e75e99d6ffefc7ab9b74529675c93b73ce2e) in Pyrite. We gave two simulated flash chips the same six records, then changed one more checksum bit on the second chip. Would the band still find the valid sixth record?
+
+[![Two flash scans diverge at slot five. A separate host test shows the next write preserving or erasing record six.](sim/storage/recovery.gif)](sim/storage/README.md)
+
+The unmodified `band.hex` ran on an Apollo4 Blue Plus model up to the flash scan, before radio startup. A separate host test ran the original storage code through the next write. Both tests use synthetic data. [Watch the boot scan, inspect the traces and reproduce the write](sim/storage/README.md).
+
+---
+
 ## Why
 
 Bands like this collect the most useful health signal there is: your body, all day and all night, for months. But the

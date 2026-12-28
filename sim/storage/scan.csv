@@ -1,0 +1,5 @@
+case,end_s,radio_commands,nor_reads,first_read_s,last_read_s,reads_at_byte_100,first_read_at_byte_100_s
+boot,6.9,0,10240,5.897282281,6.581600187,0,
+wrong-id,1.2,0,0,,,0,
+case4,1.8,0,10445,0.706578947,1.392760645,1,1.379770322
+case5,1.8,0,10240,0.706578947,1.379317604,0,
